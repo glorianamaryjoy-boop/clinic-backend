@@ -1,5 +1,4 @@
-# BASE URL = https://clinic-backend-2xu1.onrender.com
-
+# BASE URL = https://clinic-backend-2-undt.onrender.com
 ## ENDPOINTS
 | Method | Endpoint                             | Description             |
 | ------ | ------------------------------------ | ----------------------- |
